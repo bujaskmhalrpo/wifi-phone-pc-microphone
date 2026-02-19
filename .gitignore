@@ -1,0 +1,27 @@
+# === C++
+.vs/
+x64/
+Debug/
+Release/
+*.exe
+*.dll
+*.iobj
+*.ipdb
+*.pdb
+*.ilk
+*.obj
+*.log
+vcpkg_installed/
+
+# === Android Studio
+.gradle/
+local.properties
+.idea/
+build/
+app/build/
+*.iml
+*.apk
+
+# === Sys ===
+.DS_Store
+Thumbs.db
